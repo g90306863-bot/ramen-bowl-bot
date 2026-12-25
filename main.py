@@ -1,3 +1,5 @@
+"""Write the one-line ramen recipe entry to entry.txt."""
+
 import os
 
 ENTRY = (
